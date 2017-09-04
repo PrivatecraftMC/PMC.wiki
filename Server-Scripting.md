@@ -19,7 +19,7 @@ If you write it in my plugin in python it will look something like this:
 
  [Example - Python](https://pastebin.com/EuMTrBnZ)
 
-As you can see it's already easier and faster. Please note if you notice java uses _if (statement)_ and python uses _if statement:_ also notice in java true is true and false is false, in python true is True and false is False. This topic will be more, heavy covered with conversion logic in Syntax & Style.
+As you can see it's already easier and faster. Please note if you notice java uses _if (statement)_ and python uses _if statement:_ also notice in java true is true and false is false, in python true is True and false is False. This topic will be more, heavy covered with conversion logic in [Syntax & Style](https://github.com/PirvatecraftMC/PMC/wiki/Server-Scripting#syntax--style).
 
 ### Syntax & Style
 ### Going forward
