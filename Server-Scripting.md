@@ -9,7 +9,7 @@ We don't traditionally use java for all our plugin's instead we use python. Pyth
     * [Python Documentation](https://docs.python.org/3/)
     * [Python Crash Course](https://ehmatthes.github.io/pcc/cheatsheets/README.html)
     
-    After you get some basic skill's you should jump down to Thing's to know
+    After you get some basic skill's you should jump down to [Thing's to know](https://github.com/PirvatecraftMC/PMC/wiki/Server-Scripting#things-to-know)
 ### Thing's to know 
 ### Syntax & Style
 ### Going forward
