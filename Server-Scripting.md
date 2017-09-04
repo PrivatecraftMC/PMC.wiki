@@ -12,7 +12,8 @@ You need to know Python. Python will make life easier. Here are some extremely h
 After you get some basic skill's you should jump down to [Thing's to know](https://github.com/PirvatecraftMC/PMC/wiki/Server-Scripting#things-to-know)
 ### Thing's to know 
 We still use the default spigot library but python version. What does this actually mean you ask? Well here is a very good example. [SPIGOT_JAVADOC](https://hub.spigotmc.org/javadocs/spigot/). Let assume you want to write a flying script. To do this java you would need to write a hole plugin and export it. The code from java would look something like this: 
-`package main;
+`
+package main;
 
 public class main extends JavaPlugin {
 
@@ -41,15 +42,18 @@ public class main extends JavaPlugin {
 		return false;
 	}
 
-}`
+}
+`
 If you write it in my plugin in python it will look something like this:
-`if player:
+`
+if player:
 	if player.isFlying():
 		player.setAllowFlight(False)
 		player.setFlying(False)
 	else:
 		player.setAllowFlight(True)
-		player.setFlying(True)`
+		player.setFlying(True)
+`
 As you can see it's already easier and faster. Please note if you notice java uses `if (statement)` and python uses `if statement:` also notice in java true is true and false is false, in python true is True and false is False. This topic will be more, heavy covered with conversion logic in Syntax & Style.
 ### Syntax & Style
 ### Going forward
