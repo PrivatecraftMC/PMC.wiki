@@ -13,46 +13,46 @@ After you get some basic skill's you should jump down to [Thing's to know](https
 ### Thing's to know 
 We still use the default spigot library but python version. What does this actually mean you ask? Well here is a very good example. [SPIGOT_JAVADOC](https://hub.spigotmc.org/javadocs/spigot/). Let assume you want to write a flying script. To do this java you would need to write a hole plugin and export it. The code from java would look something like this: 
 
-_package main;_
+ package main; 
 
-_public class main extends JavaPlugin {_
+ public class main extends JavaPlugin { 
 
-	_public void onLoad() {}_
+	 public void onLoad() {} 
 	
-	_public void onDisable() {}_
+	 public void onDisable() {} 
 	
-	_public void onEnable() {_
-		_this.getCommand("fly").setExecutor(this); //Something like that, Im not in ide this is plain text._
-	_}_
+	 public void onEnable() { 
+		 this.getCommand("fly").setExecutor(this); //Something like that, Im not in ide this is plain text. 
+	 } 
 	
-	_public boolean onCommand(CommandSender sender, Command cmd, String label, String[] args)_
-	_{_
-		_Player player = (Player) sender;_
+	 public boolean onCommand(CommandSender sender, Command cmd, String label, String[] args) 
+	 { 
+		 Player player = (Player) sender; 
 		
-		_if(cmd.getName().equalsIgnoreCase("fly"))_
-		_{_
-			_if (player.isFlying())_
-				_player.setAllowFlight(false);_
-				_player.setFlying(false);_
-			_else _
-				_player.setAllowFlight(true);_
-				_player.setFlying(true);_
-		_}_
+		 if(cmd.getName().equalsIgnoreCase("fly")) 
+		 { 
+			 if (player.isFlying()) 
+				 player.setAllowFlight(false); 
+				 player.setFlying(false); 
+			 else  
+				 player.setAllowFlight(true); 
+				 player.setFlying(true); 
+		 } 
 	
-		_return false;_
-	_}_
+		 return false; 
+	 } 
 
-_}_
+ } 
 
 If you write it in my plugin in python it will look something like this:
 
-_if player:_
-	_if player.isFlying():_
-		_player.setAllowFlight(False)_
-		_player.setFlying(False)_
-	_else:_
-		_player.setAllowFlight(True)_
-		_player.setFlying(True)_
+ if player: 
+	 if player.isFlying(): 
+		 player.setAllowFlight(False) 
+		 player.setFlying(False) 
+	 else: 
+		 player.setAllowFlight(True) 
+		 player.setFlying(True) 
 
 As you can see it's already easier and faster. Please note if you notice java uses _if (statement)_ and python uses _if statement:_ also notice in java true is true and false is false, in python true is True and false is False. This topic will be more, heavy covered with conversion logic in Syntax & Style.
 
